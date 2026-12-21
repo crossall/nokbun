@@ -246,7 +246,7 @@ function send(){
  if(!compute(state).valid){fit();return}
  if(same(state,saved)){submitted(saved);return}
  let s=clone(state);
- openModal('<h2 id="modalTitle">희망 일정 확인</h2>'+review(s)+'<p>'+(saved?'새 일정으로 이전 응답을 변경합니다.':'학사일정 수립을 위한 익명 수요조사입니다. 집계 결과는 관리자만 확인할 수 있습니다.')+'</p><p id="error" role="alert" class="error"></p><button class="cta" type="button" id="confirm">'+(saved?'응답 변경하기':'수요조사 제출하기')+'</button><button class="secondary" type="button" id="done">다시 조정하기</button>');
+ openModal('<h2 id="modalTitle">희망 일정 확인</h2>'+review(s)+'<p>'+(saved?'새 일정으로 이전 응답을 변경합니다.':'학사일정 수립을 위한 익명 수요조사입니다. 결과 링크를 아는 사람은 누구나 집계 결과를 볼 수 있습니다.')+'</p><p id="error" role="alert" class="error"></p><button class="cta" type="button" id="confirm">'+(saved?'응답 변경하기':'수요조사 제출하기')+'</button><button class="secondary" type="button" id="done">다시 조정하기</button>');
  $('confirm').onclick=async()=>{
   if(busy)return;
   busy=true;let btn=$('confirm'),prev=btn.textContent;
